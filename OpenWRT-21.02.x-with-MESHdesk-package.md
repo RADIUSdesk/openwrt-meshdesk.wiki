@@ -34,9 +34,7 @@ These steps you have to do **ONCE ONLY**
 - Check out the OpenWRT-MESHdesk package from the SourceForge repository.
 ```shell
 #Do this in the working directory e.g. cd 21.02.0
-git clone http://gitlab01.vxwan.net/orchestrator1/vxwrt.git ./openwrt-meshdesk
-#Alternatively
-git clone git@102.131.20.223:orchestrator1/vxwrt.git ./openwrt-meshdesk
+git clone https://github.com/RADIUSdesk/openwrt-meshdesk.git
 ```
 
 - The package has three main components. Each one is located in a unique folder.
