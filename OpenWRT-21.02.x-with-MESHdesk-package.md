@@ -38,15 +38,15 @@ git clone https://github.com/RADIUSdesk/openwrt-meshdesk.git
 ```
 
 - The package has three main components. Each one is located in a unique folder.
-1. **zzz-MESHdesk** - This is the MESHdesk package which will be build by the SDK.
+1. **MESHdesk** - This is the MESHdesk package which will be build by the SDK.
 1. **files** - This is the override structure containing files to override during the build process.
 1. **luci-app-meshdesk** - This is the Luci application used to enable central control.
 
 ## Copying the three components
-- The **zzz-MESHdesk** folder needs to be copied under the package folder (openwrt/package).
+- The **MESHdesk** folder needs to be copied under the package folder (openwrt/package).
 ```shell
 #cd to the working directory
-cp -R ./openwrt-meshdesk/zzz-MESHdesk ./openwrt/package 
+cp -R ./openwrt-meshdesk/MESHdesk ./openwrt/package 
 ```
 - The **files** folder needs to sit directly under the **openwrt** folder (root level).
 ```shell
@@ -83,7 +83,7 @@ scripts/feeds install luci-app-meshdesk
 
 | Package        | Location           | Comment    | 
 | :------------- |:-------------| :----------|
-| **zzz-MESHdesk**    | Base system  |     |
+| **MESHdesk**    | Base system  |     |
 | kmod-batman-adv | Kernel Modules -> Network Support | Keep the default options |
 | lua-mosquitto  | Languages -> Lua |      |
 | **libiwinfo-lua**      | Languages -> Lua  |     |
@@ -230,10 +230,10 @@ config interface 'client_1'
 - Next we will look at the _/etc/config/meshdesk_ file and tweak it to work with our environment and our hardware.
 
 #### NOTE
-- There is a growing list of existing sample wan_network files under the _/openwrt/package/zzz-MESHdesk/files/MESHdesk/configs_ folder.
+- There is a growing list of existing sample wan_network files under the _/openwrt/package/MESHdesk/files/MESHdesk/configs_ folder.
 - They have a convention of **network_<firmware_id>** e.g. network_xiaomi_4a_100
-- Simply copy that file over _openwrt/package/zzz-MESHdesk/files/MESHdesk/configs/wan_network_
-- Those files will have a matching existing hardware section in the _openwrt/package/zzz-MESHdesk/files/MESHdesk/meshdesk_ file
+- Simply copy that file over _openwrt/package/MESHdesk/files/MESHdesk/configs/wan_network_
+- Those files will have a matching existing hardware section in the _openwrt/package/MESHdesk/files/MESHdesk/meshdesk_ file
 
 ### meshdesk
 #### Tweaks For Our Hardware
@@ -409,7 +409,7 @@ vi /etc/MESHdesk/reporting/report_to_server.lua
 
 | On Device        | On SDK           | 
 | :------------- |:-------------| 
-| /etc/MESHdesk/configs/wan_network |	openwrt/package/zzz-MESHdesk/files/MESHdesk/configs/ |
-| /etc/config/meshdesk | openwrt/package/zzz-MESHdesk/files/MESHdesk/ |
-| /etc/MESHdesk/configs/captive_config.json |openwrt/package/zzz-MESHdesk/files/MESHdesk/configs/ |
-| /etc/MESHdesk/reporting/report_to_server.lua |openwrt/package/zzz-MESHdesk/files/MESHdesk/reporting |
+| /etc/MESHdesk/configs/wan_network |	openwrt/package/MESHdesk/files/MESHdesk/configs/ |
+| /etc/config/meshdesk | openwrt/package/MESHdesk/files/MESHdesk/ |
+| /etc/MESHdesk/configs/captive_config.json |openwrt/package/MESHdesk/files/MESHdesk/configs/ |
+| /etc/MESHdesk/reporting/report_to_server.lua |openwrt/package/MESHdesk/files/MESHdesk/reporting |
