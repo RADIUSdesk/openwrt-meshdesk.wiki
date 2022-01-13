@@ -97,7 +97,7 @@ scripts/feeds install luci-app-meshdesk
 | **luci-lib-httpprotoutils** | Luci → Libraries |   |
 | **luci-lib-json**  | Luci ->  Libraries |  |
 | **luci-lib-jsonc** | Luci → Libraries |    |
-| **coova-chilli**   | Network -> Captive Portals | Select **OpenSSL** as **SSL Library**. Also select **Enable recording user-agent** |
+| **coova-chilli**   | Network -> Captive Portals | Select **OpenSSL** as **SSL Library**. Also select **Enable the JSON interface for the CoovaChilli Controller** |
 | **curl**  | Network -> File Transfer |     |
 | **relayd**  | Network -> Routing and Redirection |      |
 | **wpad IEEE 802.1x Authenticator/Supplicant (full)** | Network → WirelessAPD | Un-select wpad-basic|
