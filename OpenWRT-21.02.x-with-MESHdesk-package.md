@@ -76,6 +76,8 @@ scripts/feeds install luci-app-meshdesk
 
 ## Select Packages To Include With Firmware
 - Select the following packages when building the firmware.
+- When selecting a package there are the options to build it as a module (M) or fully include it (*).
+- **Make sure you select with the (*) option to fully include the package.**
 - Package names in bold are required.
 - The Mosquitto packages are for MQTT support.
 - The Batman packages are for mesh support.
